@@ -13,10 +13,10 @@
     "verify:production": "bash scripts/verify-cloudflare.sh"
   },
   "dependencies": {
-    "@opennextjs/cloudflare": "1.20.11",
+    "@opennextjs/cloudflare": "1.20.19",
     "framer-motion": "12.38.0",
     "lucide-react": "1.8.0",
-    "next": "16.4.1",
+    "next": "16.4.6",
     "react": "19.2.9",
     "react-dom": "19.2.9"
   },
@@ -26,9 +26,9 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.4.1",
+    "eslint-config-next": "16.4.6",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "wrangler": "4.151.0"
+    "wrangler": "4.169.1"
   }
 }
